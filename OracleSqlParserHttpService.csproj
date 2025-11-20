@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="OracleVSSqlParser">
+      <HintPath>OracleVSSqlParser.dll</HintPath>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Reference>
+    <Reference Include="OracleVSCodeServer70">
+      <HintPath>OracleVSCodeServer70.dll</HintPath>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Reference>
+      <Reference Include="OracleVSCommonTools">
+          <HintPath>OracleVSCommonTools.dll</HintPath>
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Reference>
+      <Reference Include="OracleVSToolsSharedContracts">
+          <HintPath>OracleVSToolsSharedContracts.dll</HintPath>
+          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <_ContentIncludedByDefault Remove="publish-glibc\publish-glibc\publish-glibc\publish-glibc\publish\OracleSqlParserHttpService.deps.json" />
+    <_ContentIncludedByDefault Remove="publish-glibc\publish-glibc\publish-glibc\publish-glibc\publish\OracleSqlParserHttpService.runtimeconfig.json" />
+    <_ContentIncludedByDefault Remove="publish-glibc\publish-glibc\publish-glibc\publish\OracleSqlParserHttpService.deps.json" />
+    <_ContentIncludedByDefault Remove="publish-glibc\publish-glibc\publish-glibc\publish\OracleSqlParserHttpService.runtimeconfig.json" />
+    <_ContentIncludedByDefault Remove="publish-glibc\publish-glibc\publish\OracleSqlParserHttpService.deps.json" />
+    <_ContentIncludedByDefault Remove="publish-glibc\publish-glibc\publish\OracleSqlParserHttpService.runtimeconfig.json" />
+    <_ContentIncludedByDefault Remove="publish-glibc\publish\OracleSqlParserHttpService.deps.json" />
+    <_ContentIncludedByDefault Remove="publish-glibc\publish\OracleSqlParserHttpService.runtimeconfig.json" />
+  </ItemGroup>
+
+</Project>

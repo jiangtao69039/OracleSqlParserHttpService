@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "OracleSqlParserHttpService": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://0.0.0.0:16903",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DOTNET_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://0.0.0.0:16903"
+      }
+    }
+  }
+}
