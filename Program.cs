@@ -1,6 +1,4 @@
 using OracleInternal.SqlAndPlsqlParser;
-using OracleInternal.StatementsInfo;
-using OracleVSCodeServer.Services.LanguageService;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -146,7 +144,9 @@ static string ParseOracleSQL(string sqlStatement)
     try
     {
         // 调用OracleVSSqlParser.dll的getParseContext方法
-        var parseContext = ParserUtils.getParseContext(sqlStatement);
+        //var parseContext = ParserUtils.getParseContext(sqlStatement);
+        OracleLpParser parser = new OracleLpParser();
+        var parseContext = parser.CheckStatements(sqlStatement, 12, null);
 
         // 检查是否有错误信息
         if (parseContext?.ErrorInfo?.ErrorText != null && !string.IsNullOrWhiteSpace(parseContext.ErrorInfo.ErrorText))

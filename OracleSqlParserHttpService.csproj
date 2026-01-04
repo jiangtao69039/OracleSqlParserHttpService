@@ -11,18 +11,6 @@
       <HintPath>OracleVSSqlParser.dll</HintPath>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Reference>
-    <Reference Include="OracleVSCodeServer70">
-      <HintPath>OracleVSCodeServer70.dll</HintPath>
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </Reference>
-      <Reference Include="OracleVSCommonTools">
-          <HintPath>OracleVSCommonTools.dll</HintPath>
-          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-      </Reference>
-      <Reference Include="OracleVSToolsSharedContracts">
-          <HintPath>OracleVSToolsSharedContracts.dll</HintPath>
-          <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-      </Reference>
   </ItemGroup>
 
   <ItemGroup>
